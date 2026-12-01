@@ -20,7 +20,7 @@ Keyboard Remappers (like Karabiner)
 
 More options (right click + opt)
 
-Ampliar (ctrl + cmd + F)
+Split View (ctrl + cmd + F)
 
 emojist and keyboard (ctrl + cmd + space)
 
@@ -121,6 +121,8 @@ Apparently the only real sites are .gl .pk .gd
 
 OCR (Opticl character recognition) 
 
+IDE (Integrated developer environment)
+
 
 
 ## Cyber UNAM
@@ -139,5 +141,14 @@ Diseño gráfico, experiencia de usuario, administracio´n de proyectos, diseño
 
 # Zsh 
 (nuevo interprete por defecto de IOs, casi igual a bash)
+
+
+
+## Mermaid
+
+
+## JavaScript
+
+### JASON
 
 

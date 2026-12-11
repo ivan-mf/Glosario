@@ -150,8 +150,26 @@ Diseño gráfico, experiencia de usuario, administracio´n de proyectos, diseño
 
 PWA (Progressive Web App)
 
+fswatch (Lo instalé con homebrew Para que PumaColab_Local se actualice constantemente con los cambios que haga en PumaColab)
+  Y lo agrego como función rápida a mi archivo ~/.zshrc que se llame sincronizar_dir()
+    Se abre con nano ~/.zshrc
+      Usé source  ~/.zshrc o . ~/.zshrc para que después de crear la función, mi entorno la leyera. 
+
+
+### Github 
+
+PR (Pull Reques (Pull Requt)
+
 
 ### JavaScript
+
+Corepack (Bridge between Java or node and a package manager)
+
+pnpm (gestor de paquetes rápido y eficiente en espacio en disco para proyectos de JavaScript y Node.j)
+
+YAML (YAML Ain't Markup Language, como Json pero sin llaves ni corchetes y con comentarios)
+
+
 
 
 ### JASON
@@ -164,7 +182,6 @@ Core (package)
 shared (package)
 
 route-data (package)
-
 
 ### Mermaid
 

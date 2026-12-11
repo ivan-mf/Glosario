@@ -144,11 +144,29 @@ Diseño gráfico, experiencia de usuario, administracio´n de proyectos, diseño
 
 
 
-## Mermaid
 
 
-## JavaScript
+## Diseño de Software Proyecto PumaColab
+
+PWA (Progressive Web App)
+
+
+### JavaScript
+
 
 ### JASON
+
+
+### Typescript
+
+Core (package)
+
+shared (package)
+
+route-data (package)
+
+
+### Mermaid
+
 
 
